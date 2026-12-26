@@ -12,7 +12,7 @@ export const SITE_CONFIG = {
   brandSub: 'Personal Index',
 
   // 首屏信息
-  heroTitle: '你好，我是 feikntn111',
+  heroTitle: '你好，我是\nfeikntn111',
   heroLead: '应用统计学在读，用 Python、R 与 LaTeX 整理数据管线，也写顺手的效率小工具。',
   primaryCta: '联系我',
   secondaryCta: '查看我的站点',

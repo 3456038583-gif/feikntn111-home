@@ -187,6 +187,7 @@
   line-height: 1.08;
   letter-spacing: var(--tracking-display);
   color: var(--color-ink);
+  white-space: pre-line;
 }
 
 .hero__lead {
