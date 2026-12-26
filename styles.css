@@ -48,12 +48,11 @@
   line-height: 0.96;
 }
 
-.wordmark::before {
-  content: "";
+.wordmark__mark {
   grid-row: span 2;
-  width: 28px;
-  height: 28px;
-  background: var(--color-mark);
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
 }
 
 .wordmark__main {
