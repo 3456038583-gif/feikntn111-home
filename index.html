@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人主页 - 3456038583-gif</title>
+  <meta name="description" content="瑞士网格风格的个人自我介绍主页，集中展示个人简介、兴趣标签、个人站点、近期动态、友情链接与联系方式。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">跳到正文</a>
+
+  <header class="site-header">
+    <div class="container site-nav">
+      <a class="wordmark" href="#top" aria-label="返回顶部">
+        <span class="wordmark__main" data-bind="brandMain">个人主页</span>
+        <span class="wordmark__sub" data-bind="brandSub">Index</span>
+      </a>
+      <nav aria-label="主导航">
+        <ul class="nav-links">
+          <li><a href="#profile">简介</a></li>
+          <li><a href="#sites">站点</a></li>
+          <li><a href="#now">近况</a></li>
+          <li><a href="#links">友链</a></li>
+          <li><a href="#contact">联系</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <h1 class="hero__title" id="hero-title" data-bind="heroTitle">你好，这里是我的个人主页</h1>
+          <p class="lead hero__lead" data-bind="heroLead">把个人简介、常用站点、兴趣索引与联系方式整理在同一张页面里。</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#contact" data-bind="primaryCta">联系我</a>
+            <a class="btn btn--secondary" href="#sites" data-bind="secondaryCta">查看站点目录</a>
+          </div>
+        </div>
+
+        <aside class="hero__field" aria-label="近期状态">
+          <div class="hero__year num" data-bind="heroYear">2026</div>
+          <div class="hero__now">
+            <h2 class="hero__now-title" data-bind="heroNowTitle">正在搭建自己的个人网站</h2>
+            <p class="hero__now-desc" data-bind="heroNowDesc">所有资料、兴趣标签、站点链接和友链都集中在配置文件中维护，随时替换即可上线。</p>
+            <dl class="hero__now-meta">
+              <div>
+                <dt>常驻地</dt>
+                <dd data-bind="heroLocation">中国</dd>
+              </div>
+              <div>
+                <dt>开源主页</dt>
+                <dd data-bind="heroHandle">3456038583-gif</dd>
+              </div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="profile-section" id="profile" aria-labelledby="profile-title">
+      <div class="container profile-grid">
+        <div class="profile-media">
+          <figure class="profile-photo" data-slot="profile" data-alt="个人头像、胶片摄影或书桌工作照，1:1 构图">
+            <img src="./images/spiralbinderucken-2022-9722-1920.jpg"
+                 width="1920"
+                 height="1280"
+                 alt="网格笔记本金属螺旋装订的特写照片"
+                 loading="lazy">
+          </figure>
+          <p class="profile-caption" data-bind="photoCaption">在 site.config.js 中替换照片路径，即可切换为你的头像或摄影作品。</p>
+        </div>
+
+        <div class="profile-body">
+          <div class="profile-intro">
+            <h2 id="profile-title">关于我与个人成分</h2>
+            <p class="profile-bio" data-bind="bioLine1">
+              现居 <span class="fill" data-fill="city">填写所在城市</span>，目前身份是 <span class="fill" data-fill="identity">填写专业或职业</span>。平时喜欢折腾网站、记录笔记，也收集顺手的小工具。
+            </p>
+            <p data-bind="bioLine2">
+              页面按模块拆成了简介、站点目录、近期动态与友链四块。点击下方分类，可以切换查看不同维度的兴趣标签。
+            </p>
+          </div>
+
+          <div class="specimen" data-specimen>
+            <div class="specimen__tabs" role="tablist" aria-label="兴趣与成分分类" id="specimen-tabs">
+              <button class="specimen__tab" type="button" role="tab" id="spec-tab-0" aria-controls="spec-panel-0" aria-selected="true">技术折腾</button>
+              <button class="specimen__tab" type="button" role="tab" id="spec-tab-1" aria-controls="spec-panel-1" aria-selected="false" tabindex="-1">阅读影像</button>
+              <button class="specimen__tab" type="button" role="tab" id="spec-tab-2" aria-controls="spec-panel-2" aria-selected="false" tabindex="-1">音乐日常</button>
+            </div>
+
+            <div id="specimen-panels">
+              <div class="specimen__panel" role="tabpanel" id="spec-panel-0" aria-labelledby="spec-tab-0">
+                <p class="specimen__summary">习惯用轻量静态站点与开源工具把想法快速落地。</p>
+                <ul class="specimen__tags">
+                  <li>Web 前端</li>
+                  <li>GitHub Pages</li>
+                  <li>Obsidian 笔记</li>
+                  <li>自动化脚本</li>
+                  <li>开源工具</li>
+                </ul>
+              </div>
+
+              <div class="specimen__panel" role="tabpanel" id="spec-panel-1" aria-labelledby="spec-tab-1" hidden>
+                <p class="specimen__summary">记录读过的书、拍过的日常照片与喜欢的视觉作品。</p>
+                <ul class="specimen__tags">
+                  <li>街拍与纪实</li>
+                  <li>版式设计</li>
+                  <li>非虚构阅读</li>
+                  <li>长文收藏</li>
+                  <li>独立博客</li>
+                </ul>
+              </div>
+
+              <div class="specimen__panel" role="tabpanel" id="spec-panel-2" aria-labelledby="spec-tab-2" hidden>
+                <p class="specimen__summary">写代码和通勤时的背景声，以及一些生活习惯。</p>
+                <ul class="specimen__tags">
+                  <li>纯音乐</li>
+                  <li>华语流行</li>
+                  <li>夜猫子</li>
+                  <li>手冲咖啡</li>
+                  <li>慢跑</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sites-section" id="sites" aria-labelledby="sites-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="sites-title">我的站点与项目</h2>
+          <div class="section-head__copy">
+            <p class="lead section-head__lead">常用入口与公开仓库，按分类筛选。</p>
+            <div class="filter-bar" role="group" aria-label="筛选站点分类" id="site-filters">
+              <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">全部</button>
+              <button class="filter-btn" type="button" data-filter="site" aria-pressed="false">个人站点</button>
+              <button class="filter-btn" type="button" data-filter="project" aria-pressed="false">开源项目</button>
+              <button class="filter-btn" type="button" data-filter="notes" aria-pressed="false">学习与工具</button>
+            </div>
+          </div>
+        </div>
+
+        <ul class="sites-list" id="sites-list">
+          <li class="site-row" data-kind="site">
+            <h3 class="site-row__name">GitHub 主页</h3>
+            <span class="site-row__kind">个人站点</span>
+            <p class="site-row__desc">公开代码仓库、提交记录与开源实验项目的集合入口。</p>
+            <a class="site-row__link" href="https://github.com/3456038583-gif" target="_blank" rel="noopener noreferrer">打开仓库</a>
+          </li>
+          <li class="site-row" data-kind="notes">
+            <h3 class="site-row__name">考研数学站</h3>
+            <span class="site-row__kind">学习与工具</span>
+            <p class="site-row__desc">整理数学笔记与复习资料的静态知识站点仓库。</p>
+            <a class="site-row__link" href="https://github.com/3456038583-gif/kaoyan-math-site" target="_blank" rel="noopener noreferrer">查看项目</a>
+          </li>
+          <li class="site-row" data-kind="project">
+            <h3 class="site-row__name">MusicSquare</h3>
+            <span class="site-row__kind">开源项目</span>
+            <p class="site-row__desc">围绕音乐播放与歌单整理搭建的个人项目仓库。</p>
+            <a class="site-row__link" href="https://github.com/3456038583-gif/musicsquare" target="_blank" rel="noopener noreferrer">查看项目</a>
+          </li>
+          <li class="site-row" data-kind="notes">
+            <h3 class="site-row__name">Obsidian 笔记库</h3>
+            <span class="site-row__kind">学习与工具</span>
+            <p class="site-row__desc">长期沉淀的个人学习笔记与知识卡片同步仓库。</p>
+            <a class="site-row__link" href="https://github.com/3456038583-gif/study-obsidian" target="_blank" rel="noopener noreferrer">查看项目</a>
+          </li>
+          <li class="site-row" data-kind="site">
+            <h3 class="site-row__name">个人博客位</h3>
+            <span class="site-row__kind">个人站点</span>
+            <p class="site-row__desc">预留给长文章与周记的独立博客入口，可在配置文件中填入域名。</p>
+            <a class="site-row__link" href="#contact">待配置链接</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="field-band" id="now" aria-labelledby="now-title">
+      <div class="container field-band__grid">
+        <div class="field-band__left">
+          <h2 class="field-band__title" id="now-title">近期动态与清单</h2>
+          <p class="lead field-band__lead">记录当下正在推进的事情、常用设备和今年的计划。</p>
+          <div class="field-band__tabs" role="tablist" aria-label="近期动态切换" id="now-tabs">
+            <button class="field-tab" type="button" role="tab" id="now-tab-0" aria-controls="now-panel-0" aria-selected="true">现在在做</button>
+            <button class="field-tab" type="button" role="tab" id="now-tab-1" aria-controls="now-panel-1" aria-selected="false" tabindex="-1">常用工具</button>
+            <button class="field-tab" type="button" role="tab" id="now-tab-2" aria-controls="now-panel-2" aria-selected="false" tabindex="-1">今年目标</button>
+          </div>
+        </div>
+
+        <div class="field-band__right" id="now-panels">
+          <div role="tabpanel" id="now-panel-0" aria-labelledby="now-tab-0">
+            <div class="field-band__display num">NOW</div>
+            <ul class="field-list">
+              <li><span class="field-list__k">个人主页</span><span class="field-list__v">完善自我介绍页面框架，并补充真实内容与照片。</span></li>
+              <li><span class="field-list__k">知识整理</span><span class="field-list__v">持续维护 Obsidian 笔记库与专题复习站。</span></li>
+              <li><span class="field-list__k">部署方式</span><span class="field-list__v">通过 GitHub Pages 自动发布，提交即更新。</span></li>
+            </ul>
+          </div>
+
+          <div role="tabpanel" id="now-panel-1" aria-labelledby="now-tab-1" hidden>
+            <div class="field-band__display num">GEAR</div>
+            <ul class="field-list">
+              <li><span class="field-list__k">笔记系统</span><span class="field-list__v">Obsidian 配合 Git 进行多端同步与版本备份。</span></li>
+              <li><span class="field-list__k">开发环境</span><span class="field-list__v">macOS 终端、Git、Node 与轻量静态构建流程。</span></li>
+              <li><span class="field-list__k">站点托管</span><span class="field-list__v">GitHub Pages 静态托管，支持后续绑定自定义域名。</span></li>
+            </ul>
+          </div>
+
+          <div role="tabpanel" id="now-panel-2" aria-labelledby="now-tab-2" hidden>
+            <div class="field-band__display num">2026</div>
+            <ul class="field-list">
+              <li><span class="field-list__k">写字输出</span><span class="field-list__v">把零散笔记整理成可读的长文并公开归档。</span></li>
+              <li><span class="field-list__k">小工具</span><span class="field-list__v">把日常顺手的脚本做成网页端可直接访问的小应用。</span></li>
+              <li><span class="field-list__k">结识朋友</span><span class="field-list__v">和更多独立站长交换友链，持续维护这份目录。</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="friends-section" id="links" aria-labelledby="links-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="links-title">友情链接</h2>
+          <div class="section-head__copy">
+            <p class="lead section-head__lead">常逛的独立主页与预留友链位，欢迎发邮件交换链接。</p>
+          </div>
+        </div>
+
+        <ul class="friends-grid" id="friends-grid">
+          <li class="friend-well">
+            <div class="friend-well__head">
+              <h3 class="friend-well__name">Kison</h3>
+              <p class="friend-well__desc">应用统计在读，记录摄影、跑步与数码折腾的个人主页。</p>
+            </div>
+            <a class="friend-well__link" href="https://xyf.dpdns.org/" target="_blank" rel="noopener noreferrer">访问主页</a>
+          </li>
+          <li class="friend-well">
+            <div class="friend-well__head">
+              <h3 class="friend-well__name">Cicada000</h3>
+              <p class="friend-well__desc">极简文学风个人站点，包含博客与自研主题项目。</p>
+            </div>
+            <a class="friend-well__link" href="https://www.cicada000.work/" target="_blank" rel="noopener noreferrer">访问主页</a>
+          </li>
+          <li class="friend-well">
+            <div class="friend-well__head">
+              <h3 class="friend-well__name">GitHub</h3>
+              <p class="friend-well__desc">我的公开仓库与主页源码所在地。</p>
+            </div>
+            <a class="friend-well__link" href="https://github.com/3456038583-gif" target="_blank" rel="noopener noreferrer">打开页面</a>
+          </li>
+          <li class="friend-well">
+            <div class="friend-well__head">
+              <h3 class="friend-well__name">虚位以待</h3>
+              <p class="friend-well__desc">预留友链位，在 site.config.js 里填入朋友的名称与网址。</p>
+            </div>
+            <a class="friend-well__link" href="#contact">申请交换</a>
+          </li>
+          <li class="friend-well">
+            <div class="friend-well__head">
+              <h3 class="friend-well__name">虚位以待</h3>
+              <p class="friend-well__desc">支持任意独立博客、作品集或个人导航页。</p>
+            </div>
+            <a class="friend-well__link" href="#contact">申请交换</a>
+          </li>
+          <li class="friend-well">
+            <div class="friend-well__head">
+              <h3 class="friend-well__name">虚位以待</h3>
+              <p class="friend-well__desc">按名称、一句话简介和网址三项维护即可。</p>
+            </div>
+            <a class="friend-well__link" href="#contact">申请交换</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="footer-top">
+        <h2 class="footer-statement" id="contact-title" data-bind="footerStatement">写信交流、交换友链，或聊聊新想法。</h2>
+
+        <ul class="contact-list" id="contact-list">
+          <li class="contact-item">
+            <span class="contact-item__label">电子邮箱</span>
+            <div class="contact-item__actions">
+              <a class="contact-item__value" href="mailto:3456038583@qq.com" data-bind="emailLink">3456038583@qq.com</a>
+              <button class="copy-btn" type="button" data-copy="3456038583@qq.com">复制邮箱</button>
+            </div>
+          </li>
+          <li class="contact-item">
+            <span class="contact-item__label">GitHub</span>
+            <div class="contact-item__actions">
+              <a class="contact-item__value" href="https://github.com/3456038583-gif" target="_blank" rel="noopener noreferrer">github.com/3456038583-gif</a>
+            </div>
+          </li>
+          <li class="contact-item">
+            <span class="contact-item__label">社交主页</span>
+            <div class="contact-item__actions">
+              <a class="contact-item__value" href="#profile">在配置文件中添加 Bilibili、X 或 Telegram</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-links">
+          <a href="#top">回到顶部</a>
+          <a href="#profile">简介</a>
+          <a href="#sites">站点</a>
+          <a href="#links">友链</a>
+        </div>
+        <p data-credits>Photographs: <a href="https://commons.wikimedia.org/wiki/File:Spiralbinder%C3%BCcken_--_2022_--_9722.jpg" target="_blank" rel="noopener noreferrer">Dietmar Rabich</a> (CC BY-SA 4.0, Wikimedia Commons)</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
