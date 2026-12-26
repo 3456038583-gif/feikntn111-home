@@ -8,15 +8,14 @@
 - **单文件配置**：所有个人资料、兴趣标签、站点目录、近期动态、友链与联系方式都集中在 [`site.config.js`](./site.config.js)。
 - **站点 Logo**：采用 Grid F 方案（[`favicon.svg`](./favicon.svg) 与 [`apple-touch-icon.png`](./apple-touch-icon.png)），同时用于顶部导航与浏览器图标。
 
-## 日常更新与部署到 Cloudflare Pages
+## 日常更新与部署到 Cloudflare（www.feikntn111.com）
 
 1. 编辑 [`site.config.js`](./site.config.js)（或替换 `images/` 中的照片）。
 2. 提交到 GitHub 备份：
    ```bash
    git add . && git commit -m "chore: update profile" && git push
    ```
-3. 使用 Wrangler 直接部署到 Cloudflare Pages：
+3. 使用 Wrangler 直接部署到 `https://www.feikntn111.com/`：
    ```bash
-   npx wrangler pages deploy . --project-name feikntn111-home
+   npx wrangler deploy
    ```
-   （如在 Cloudflare Dashboard 绑定了自有域名，如 `feikntn111.com` 或 `home.feikntn111.com`，部署后自动生效。）

@@ -1,0 +1,13 @@
+{
+  "name": "feikntn111-home",
+  "compatibility_date": "2026-12-26",
+  "assets": {
+    "directory": "."
+  },
+  "routes": [
+    {
+      "pattern": "www.feikntn111.com",
+      "custom_domain": true
+    }
+  ]
+}

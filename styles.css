@@ -676,7 +676,7 @@
 .contact-item {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   gap: var(--space-md);
   padding-block: var(--space-md);
@@ -688,9 +688,19 @@
 }
 
 .contact-item__label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
   font-size: var(--text-sm);
   font-weight: 500;
-  color: var(--color-muted);
+  color: var(--color-ink-2);
+}
+
+.contact-item__icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: var(--color-ink);
 }
 
 .contact-item__actions {

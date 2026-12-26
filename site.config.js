@@ -175,30 +175,35 @@ export const SITE_CONFIG = {
   footerStatement: '欢迎交流统计、数据工具，或交换友链。',
   contacts: [
     {
+      icon: 'gmail',
       label: 'Gmail',
       text: 'feikntn111@gmail.com',
       href: 'mailto:feikntn111@gmail.com',
       copyValue: 'feikntn111@gmail.com',
     },
     {
+      icon: 'github',
       label: 'GitHub',
       text: 'github.com/3456038583-gif',
       href: 'https://github.com/3456038583-gif',
       external: true,
     },
     {
+      icon: 'x',
       label: 'X (Twitter)',
       text: '@feikntn111',
       href: 'https://x.com/feikntn111',
       external: true,
     },
     {
+      icon: 'telegram',
       label: 'Telegram',
       text: '@feikntn222',
       href: 'https://t.me/feikntn222',
       external: true,
     },
     {
+      icon: 'instagram',
       label: 'Instagram',
       text: '@feikntn111',
       href: 'https://www.instagram.com/feikntn111',
