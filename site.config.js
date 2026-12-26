@@ -209,5 +209,12 @@ export const SITE_CONFIG = {
       href: 'https://www.instagram.com/feikntn111',
       external: true,
     },
+    {
+      icon: 'bilibili',
+      label: 'Bilibili',
+      text: 'feikntn111',
+      href: 'https://space.bilibili.com/3493279823825234',
+      external: true,
+    },
   ],
 };
