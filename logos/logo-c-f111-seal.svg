@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Logo C: F111 Monogram Seal">
+  <rect width="64" height="64" fill="#131727"/>
+  <!-- Modular F skeleton on left -->
+  <rect x="10" y="12" width="8" height="40" fill="#F8F7F3"/>
+  <rect x="18" y="12" width="14" height="8" fill="#F8F7F3"/>
+  <rect x="18" y="28" width="10" height="8" fill="#F8F7F3"/>
+  <!-- 111 rhythm bars on right -->
+  <rect x="34" y="24" width="5" height="28" fill="#466EF2"/>
+  <rect x="42" y="24" width="5" height="28" fill="#466EF2"/>
+  <rect x="50" y="24" width="5" height="28" fill="#466EF2"/>
+  <!-- Swiss Red anchor block above 111 -->
+  <rect x="34" y="12" width="21" height="8" fill="#D83B28"/>
+</svg>

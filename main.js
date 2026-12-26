@@ -25,6 +25,7 @@ function hydrateSimpleBindings() {
     heroLocation: SITE_CONFIG.heroLocation,
     heroHandle: SITE_CONFIG.heroHandle,
     photoCaption: SITE_CONFIG.profilePhoto?.caption,
+    bioLine1: SITE_CONFIG.bio?.line1,
     bioLine2: SITE_CONFIG.bio?.line2,
     footerStatement: SITE_CONFIG.footerStatement,
   };
@@ -35,13 +36,6 @@ function hydrateSimpleBindings() {
       node.textContent = value;
     });
   });
-
-  if (SITE_CONFIG.bio) {
-    const citySlot = document.querySelector('[data-fill="city"]');
-    const idSlot = document.querySelector('[data-fill="identity"]');
-    if (citySlot && SITE_CONFIG.bio.city) citySlot.textContent = SITE_CONFIG.bio.city;
-    if (idSlot && SITE_CONFIG.bio.identity) idSlot.textContent = SITE_CONFIG.bio.identity;
-  }
 
   if (SITE_CONFIG.profilePhoto?.src && typeof window.hallmarkSlots === 'function') {
     window.hallmarkSlots({

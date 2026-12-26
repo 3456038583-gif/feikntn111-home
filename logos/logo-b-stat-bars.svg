@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Logo B: Distribution Bars">
+  <rect width="64" height="64" fill="#F8F7F3"/>
+  <!-- Statistical histogram / bell distribution columns -->
+  <rect x="10" y="34" width="12" height="20" fill="#131727"/>
+  <rect x="26" y="22" width="12" height="32" fill="#2045C8"/>
+  <rect x="42" y="30" width="12" height="24" fill="#131727"/>
+  <!-- Swiss Red peak / mean marker -->
+  <rect x="26" y="10" width="12" height="8" fill="#D83B28"/>
+</svg>

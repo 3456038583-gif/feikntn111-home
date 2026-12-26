@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>个人主页 - 3456038583-gif</title>
-  <meta name="description" content="瑞士网格风格的个人自我介绍主页，集中展示个人简介、兴趣标签、个人站点、近期动态、友情链接与联系方式。">
+  <title>feikntn111 - 个人主页</title>
+  <meta name="description" content="feikntn111 的个人主页：应用统计学在读，专注于数据管线、Python、R、LaTeX、AI 工作流与个人站点导航。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet">
@@ -16,8 +16,8 @@
   <header class="site-header">
     <div class="container site-nav">
       <a class="wordmark" href="#top" aria-label="返回顶部">
-        <span class="wordmark__main" data-bind="brandMain">个人主页</span>
-        <span class="wordmark__sub" data-bind="brandSub">Index</span>
+        <span class="wordmark__main" data-bind="brandMain">feikntn111</span>
+        <span class="wordmark__sub" data-bind="brandSub">Personal Index</span>
       </a>
       <nav aria-label="主导航">
         <ul class="nav-links">
@@ -35,27 +35,27 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero__grid">
         <div class="hero__copy">
-          <h1 class="hero__title" id="hero-title" data-bind="heroTitle">你好，这里是我的个人主页</h1>
-          <p class="lead hero__lead" data-bind="heroLead">把个人简介、常用站点、兴趣索引与联系方式整理在同一张页面里。</p>
+          <h1 class="hero__title" id="hero-title" data-bind="heroTitle">你好，我是 feikntn111</h1>
+          <p class="lead hero__lead" data-bind="heroLead">应用统计学在读，用 Python、R 与 LaTeX 整理数据管线，也写顺手的效率小工具。</p>
           <div class="hero__actions">
             <a class="btn btn--primary" href="#contact" data-bind="primaryCta">联系我</a>
-            <a class="btn btn--secondary" href="#sites" data-bind="secondaryCta">查看站点目录</a>
+            <a class="btn btn--secondary" href="#sites" data-bind="secondaryCta">查看我的站点</a>
           </div>
         </div>
 
         <aside class="hero__field" aria-label="近期状态">
           <div class="hero__year num" data-bind="heroYear">2026</div>
           <div class="hero__now">
-            <h2 class="hero__now-title" data-bind="heroNowTitle">正在搭建自己的个人网站</h2>
-            <p class="hero__now-desc" data-bind="heroNowDesc">所有资料、兴趣标签、站点链接和友链都集中在配置文件中维护，随时替换即可上线。</p>
+            <h2 class="hero__now-title" data-bind="heroNowTitle">统计建模、自动化工具与 AI 工作流</h2>
+            <p class="hero__now-desc" data-bind="heroNowDesc">最近在把实证建模、终端 AI Agent 与 MCP 纳入日常效率体系，同时持续维护考研资料站群。</p>
             <dl class="hero__now-meta">
               <div>
                 <dt>常驻地</dt>
-                <dd data-bind="heroLocation">中国</dd>
+                <dd data-bind="heroLocation">浙江</dd>
               </div>
               <div>
-                <dt>开源主页</dt>
-                <dd data-bind="heroHandle">3456038583-gif</dd>
+                <dt>代号</dt>
+                <dd data-bind="heroHandle">feikntn111</dd>
               </div>
             </dl>
           </div>
@@ -73,58 +73,65 @@
                  alt="网格笔记本金属螺旋装订的特写照片"
                  loading="lazy">
           </figure>
-          <p class="profile-caption" data-bind="photoCaption">在 site.config.js 中替换照片路径，即可切换为你的头像或摄影作品。</p>
+          <p class="profile-caption" data-bind="photoCaption">可在 site.config.js 中替换 profilePhoto.src 为个人头像或摄影作品。</p>
         </div>
 
         <div class="profile-body">
           <div class="profile-intro">
             <h2 id="profile-title">关于我与个人成分</h2>
             <p class="profile-bio" data-bind="bioLine1">
-              现居 <span class="fill" data-fill="city">填写所在城市</span>，目前身份是 <span class="fill" data-fill="identity">填写专业或职业</span>。平时喜欢折腾网站、记录笔记，也收集顺手的小工具。
+              常居浙江，应用统计学在读本科生，日常关注统计建模、计量经济学、时间序列分析与数据挖掘。
             </p>
             <p data-bind="bioLine2">
-              页面按模块拆成了简介、站点目录、近期动态与友链四块。点击下方分类，可以切换查看不同维度的兴趣标签。
+              习惯用 Python 与 R 搭建清晰的数据管线，用 LaTeX 写论文，用 Obsidian、Raycast 与 Zotero 搭配 Git 管理知识库；在代码与数字之外，喜欢规律健身、徒步、电影美学与 Spotify 歌单。
             </p>
           </div>
 
           <div class="specimen" data-specimen>
             <div class="specimen__tabs" role="tablist" aria-label="兴趣与成分分类" id="specimen-tabs">
-              <button class="specimen__tab" type="button" role="tab" id="spec-tab-0" aria-controls="spec-panel-0" aria-selected="true">技术折腾</button>
-              <button class="specimen__tab" type="button" role="tab" id="spec-tab-1" aria-controls="spec-panel-1" aria-selected="false" tabindex="-1">阅读影像</button>
-              <button class="specimen__tab" type="button" role="tab" id="spec-tab-2" aria-controls="spec-panel-2" aria-selected="false" tabindex="-1">音乐日常</button>
+              <button class="specimen__tab" type="button" role="tab" id="spec-tab-0" aria-controls="spec-panel-0" aria-selected="true">统计与数据</button>
+              <button class="specimen__tab" type="button" role="tab" id="spec-tab-1" aria-controls="spec-panel-1" aria-selected="false" tabindex="-1">AI 与效率流</button>
+              <button class="specimen__tab" type="button" role="tab" id="spec-tab-2" aria-controls="spec-panel-2" aria-selected="false" tabindex="-1">生活与日常</button>
             </div>
 
             <div id="specimen-panels">
               <div class="specimen__panel" role="tabpanel" id="spec-panel-0" aria-labelledby="spec-tab-0">
-                <p class="specimen__summary">习惯用轻量静态站点与开源工具把想法快速落地。</p>
+                <p class="specimen__summary">从实证研究到数据管线，偏爱可复现、结构清晰的分析流程。</p>
                 <ul class="specimen__tags">
-                  <li>Web 前端</li>
-                  <li>GitHub Pages</li>
-                  <li>Obsidian 笔记</li>
-                  <li>自动化脚本</li>
-                  <li>开源工具</li>
+                  <li>应用统计学</li>
+                  <li>Python</li>
+                  <li>R 语言</li>
+                  <li>LaTeX</li>
+                  <li>计量经济学</li>
+                  <li>时间序列</li>
+                  <li>数据挖掘</li>
+                  <li>Jupyter</li>
                 </ul>
               </div>
 
               <div class="specimen__panel" role="tabpanel" id="spec-panel-1" aria-labelledby="spec-tab-1" hidden>
-                <p class="specimen__summary">记录读过的书、拍过的日常照片与喜欢的视觉作品。</p>
+                <p class="specimen__summary">围绕 macOS 与终端打造低摩擦工作环境，所有资料纳入 Git 版本管理。</p>
                 <ul class="specimen__tags">
-                  <li>街拍与纪实</li>
-                  <li>版式设计</li>
-                  <li>非虚构阅读</li>
-                  <li>长文收藏</li>
-                  <li>独立博客</li>
+                  <li>AI Agents</li>
+                  <li>MCP</li>
+                  <li>本地模型部署</li>
+                  <li>终端工作流</li>
+                  <li>macOS</li>
+                  <li>Obsidian</li>
+                  <li>Raycast</li>
+                  <li>Zotero</li>
                 </ul>
               </div>
 
               <div class="specimen__panel" role="tabpanel" id="spec-panel-2" aria-labelledby="spec-tab-2" hidden>
-                <p class="specimen__summary">写代码和通勤时的背景声，以及一些生活习惯。</p>
+                <p class="specimen__summary">离开屏幕后的固定节奏：运动、走路、看片与听歌。</p>
                 <ul class="specimen__tags">
-                  <li>纯音乐</li>
-                  <li>华语流行</li>
-                  <li>夜猫子</li>
-                  <li>手冲咖啡</li>
-                  <li>慢跑</li>
+                  <li>规律健身</li>
+                  <li>户外徒步</li>
+                  <li>电影美学</li>
+                  <li>Spotify</li>
+                  <li>自动化脚本</li>
+                  <li>浙江</li>
                 </ul>
               </div>
             </div>
@@ -138,46 +145,46 @@
         <div class="section-head">
           <h2 id="sites-title">我的站点与项目</h2>
           <div class="section-head__copy">
-            <p class="lead section-head__lead">常用入口与公开仓库，按分类筛选。</p>
+            <p class="lead section-head__lead">在线站点、构建管线与公开仓库，按分类筛选。</p>
             <div class="filter-bar" role="group" aria-label="筛选站点分类" id="site-filters">
               <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">全部</button>
-              <button class="filter-btn" type="button" data-filter="site" aria-pressed="false">个人站点</button>
+              <button class="filter-btn" type="button" data-filter="site" aria-pressed="false">在线站点</button>
               <button class="filter-btn" type="button" data-filter="project" aria-pressed="false">开源项目</button>
-              <button class="filter-btn" type="button" data-filter="notes" aria-pressed="false">学习与工具</button>
+              <button class="filter-btn" type="button" data-filter="notes" aria-pressed="false">笔记仓库</button>
             </div>
           </div>
         </div>
 
         <ul class="sites-list" id="sites-list">
           <li class="site-row" data-kind="site">
-            <h3 class="site-row__name">GitHub 主页</h3>
-            <span class="site-row__kind">个人站点</span>
-            <p class="site-row__desc">公开代码仓库、提交记录与开源实验项目的集合入口。</p>
-            <a class="site-row__link" href="https://github.com/3456038583-gif" target="_blank" rel="noopener noreferrer">打开仓库</a>
+            <h3 class="site-row__name">考研资料总库</h3>
+            <span class="site-row__kind">在线站点</span>
+            <p class="site-row__desc">数学、英语、政治历年真题与红宝书词库聚合站，支持云同步与 macOS 离线桌面版。</p>
+            <a class="site-row__link" href="https://kaoyan.feikntn111.com" target="_blank" rel="noopener noreferrer">访问站点</a>
           </li>
-          <li class="site-row" data-kind="notes">
-            <h3 class="site-row__name">考研数学站</h3>
-            <span class="site-row__kind">学习与工具</span>
-            <p class="site-row__desc">整理数学笔记与复习资料的静态知识站点仓库。</p>
-            <a class="site-row__link" href="https://github.com/3456038583-gif/kaoyan-math-site" target="_blank" rel="noopener noreferrer">查看项目</a>
+          <li class="site-row" data-kind="site">
+            <h3 class="site-row__name">考研数学真题速查</h3>
+            <span class="site-row__kind">在线站点</span>
+            <p class="site-row__desc">2010 至 2027 数一二三历年真题、模拟卷与反例大全，提供逐题 LaTeX 详析与错题本。</p>
+            <a class="site-row__link" href="https://math.feikntn111.com" target="_blank" rel="noopener noreferrer">访问站点</a>
+          </li>
+          <li class="site-row" data-kind="project">
+            <h3 class="site-row__name">考研站构建管线</h3>
+            <span class="site-row__kind">开源项目</span>
+            <p class="site-row__desc">驱动站群的 Python 自动化脚本：Obsidian 知识库预渲染、英语真题页与政治题库生成。</p>
+            <a class="site-row__link" href="https://github.com/3456038583-gif/kaoyan-build-tools" target="_blank" rel="noopener noreferrer">查看源码</a>
           </li>
           <li class="site-row" data-kind="project">
             <h3 class="site-row__name">MusicSquare</h3>
             <span class="site-row__kind">开源项目</span>
-            <p class="site-row__desc">围绕音乐播放与歌单整理搭建的个人项目仓库。</p>
-            <a class="site-row__link" href="https://github.com/3456038583-gif/musicsquare" target="_blank" rel="noopener noreferrer">查看项目</a>
+            <p class="site-row__desc">轻量多源音乐搜索、在线试听与下载网页工具。</p>
+            <a class="site-row__link" href="https://github.com/3456038583-gif/musicsquare" target="_blank" rel="noopener noreferrer">查看源码</a>
           </li>
           <li class="site-row" data-kind="notes">
-            <h3 class="site-row__name">Obsidian 笔记库</h3>
-            <span class="site-row__kind">学习与工具</span>
-            <p class="site-row__desc">长期沉淀的个人学习笔记与知识卡片同步仓库。</p>
-            <a class="site-row__link" href="https://github.com/3456038583-gif/study-obsidian" target="_blank" rel="noopener noreferrer">查看项目</a>
-          </li>
-          <li class="site-row" data-kind="site">
-            <h3 class="site-row__name">个人博客位</h3>
-            <span class="site-row__kind">个人站点</span>
-            <p class="site-row__desc">预留给长文章与周记的独立博客入口，可在配置文件中填入域名。</p>
-            <a class="site-row__link" href="#contact">待配置链接</a>
+            <h3 class="site-row__name">Obsidian 知识库</h3>
+            <span class="site-row__kind">笔记仓库</span>
+            <p class="site-row__desc">长期沉淀的课程笔记、方法论整理与 Git 同步存档。</p>
+            <a class="site-row__link" href="https://github.com/3456038583-gif/study-obsidian" target="_blank" rel="noopener noreferrer">打开仓库</a>
           </li>
         </ul>
       </div>
@@ -187,11 +194,11 @@
       <div class="container field-band__grid">
         <div class="field-band__left">
           <h2 class="field-band__title" id="now-title">近期动态与清单</h2>
-          <p class="lead field-band__lead">记录当下正在推进的事情、常用设备和今年的计划。</p>
+          <p class="lead field-band__lead">记录当下正在推进的事情、常用工具链与今年规划。</p>
           <div class="field-band__tabs" role="tablist" aria-label="近期动态切换" id="now-tabs">
-            <button class="field-tab" type="button" role="tab" id="now-tab-0" aria-controls="now-panel-0" aria-selected="true">现在在做</button>
+            <button class="field-tab" type="button" role="tab" id="now-tab-0" aria-controls="now-panel-0" aria-selected="true">近期聚焦</button>
             <button class="field-tab" type="button" role="tab" id="now-tab-1" aria-controls="now-panel-1" aria-selected="false" tabindex="-1">常用工具</button>
-            <button class="field-tab" type="button" role="tab" id="now-tab-2" aria-controls="now-panel-2" aria-selected="false" tabindex="-1">今年目标</button>
+            <button class="field-tab" type="button" role="tab" id="now-tab-2" aria-controls="now-panel-2" aria-selected="false" tabindex="-1">页面规划</button>
           </div>
         </div>
 
@@ -199,27 +206,27 @@
           <div role="tabpanel" id="now-panel-0" aria-labelledby="now-tab-0">
             <div class="field-band__display num">NOW</div>
             <ul class="field-list">
-              <li><span class="field-list__k">个人主页</span><span class="field-list__v">完善自我介绍页面框架，并补充真实内容与照片。</span></li>
-              <li><span class="field-list__k">知识整理</span><span class="field-list__v">持续维护 Obsidian 笔记库与专题复习站。</span></li>
-              <li><span class="field-list__k">部署方式</span><span class="field-list__v">通过 GitHub Pages 自动发布，提交即更新。</span></li>
+              <li><span class="field-list__k">实证与建模</span><span class="field-list__v">推进应用统计实证研究、定量建模与 LaTeX 论文写作。</span></li>
+              <li><span class="field-list__k">数据自动化</span><span class="field-list__v">完善数据采集管线、浏览器自动化脚本与 API 工具链。</span></li>
+              <li><span class="field-list__k">AI 工作流</span><span class="field-list__v">探索 AI Agents、MCP 协议与本地模型在终端中的落地。</span></li>
             </ul>
           </div>
 
           <div role="tabpanel" id="now-panel-1" aria-labelledby="now-tab-1" hidden>
             <div class="field-band__display num">GEAR</div>
             <ul class="field-list">
-              <li><span class="field-list__k">笔记系统</span><span class="field-list__v">Obsidian 配合 Git 进行多端同步与版本备份。</span></li>
-              <li><span class="field-list__k">开发环境</span><span class="field-list__v">macOS 终端、Git、Node 与轻量静态构建流程。</span></li>
-              <li><span class="field-list__k">站点托管</span><span class="field-list__v">GitHub Pages 静态托管，支持后续绑定自定义域名。</span></li>
+              <li><span class="field-list__k">数据与写作</span><span class="field-list__v">Python、R、Jupyter 与 LaTeX 负责计算、图表与论文排版。</span></li>
+              <li><span class="field-list__k">知识与检索</span><span class="field-list__v">Obsidian、Zotero 与 Raycast 配合 Git 管理日常资料。</span></li>
+              <li><span class="field-list__k">部署与托管</span><span class="field-list__v">静态站点与工具页面统一托管在 Cloudflare Pages。</span></li>
             </ul>
           </div>
 
           <div role="tabpanel" id="now-panel-2" aria-labelledby="now-tab-2" hidden>
             <div class="field-band__display num">2026</div>
             <ul class="field-list">
-              <li><span class="field-list__k">写字输出</span><span class="field-list__v">把零散笔记整理成可读的长文并公开归档。</span></li>
-              <li><span class="field-list__k">小工具</span><span class="field-list__v">把日常顺手的脚本做成网页端可直接访问的小应用。</span></li>
-              <li><span class="field-list__k">结识朋友</span><span class="field-list__v">和更多独立站长交换友链，持续维护这份目录。</span></li>
+              <li><span class="field-list__k">个人主页</span><span class="field-list__v">完善个人主页与专属 Logo，接入自有域名统一入口。</span></li>
+              <li><span class="field-list__k">公开工具</span><span class="field-list__v">继续维护考研站群与日常省时间的轻量自动化脚本。</span></li>
+              <li><span class="field-list__k">交流分享</span><span class="field-list__v">记录统计学、工具链与生活碎片，欢迎同好交换友链。</span></li>
             </ul>
           </div>
         </div>
@@ -246,35 +253,35 @@
           <li class="friend-well">
             <div class="friend-well__head">
               <h3 class="friend-well__name">Cicada000</h3>
-              <p class="friend-well__desc">极简文学风个人站点，包含博客与自研主题项目。</p>
+              <p class="friend-well__desc">浙江在读，极简文学风个人站点与自研 Hugo 主题。</p>
             </div>
             <a class="friend-well__link" href="https://www.cicada000.work/" target="_blank" rel="noopener noreferrer">访问主页</a>
           </li>
           <li class="friend-well">
             <div class="friend-well__head">
-              <h3 class="friend-well__name">GitHub</h3>
-              <p class="friend-well__desc">我的公开仓库与主页源码所在地。</p>
+              <h3 class="friend-well__name">GitHub Profile</h3>
+              <p class="friend-well__desc">feikntn111 的公开代码仓库、项目说明与提交记录。</p>
             </div>
             <a class="friend-well__link" href="https://github.com/3456038583-gif" target="_blank" rel="noopener noreferrer">打开页面</a>
           </li>
           <li class="friend-well">
             <div class="friend-well__head">
               <h3 class="friend-well__name">虚位以待</h3>
-              <p class="friend-well__desc">预留友链位，在 site.config.js 里填入朋友的名称与网址。</p>
+              <p class="friend-well__desc">预留友链位，欢迎独立博客或个人主页发邮件交换链接。</p>
             </div>
             <a class="friend-well__link" href="#contact">申请交换</a>
           </li>
           <li class="friend-well">
             <div class="friend-well__head">
               <h3 class="friend-well__name">虚位以待</h3>
-              <p class="friend-well__desc">支持任意独立博客、作品集或个人导航页。</p>
+              <p class="friend-well__desc">支持个人主页、学术站点、工具站或技术博客。</p>
             </div>
             <a class="friend-well__link" href="#contact">申请交换</a>
           </li>
           <li class="friend-well">
             <div class="friend-well__head">
               <h3 class="friend-well__name">虚位以待</h3>
-              <p class="friend-well__desc">按名称、一句话简介和网址三项维护即可。</p>
+              <p class="friend-well__desc">在 site.config.js 中按名称、简介和网址三项维护即可。</p>
             </div>
             <a class="friend-well__link" href="#contact">申请交换</a>
           </li>
@@ -286,14 +293,14 @@
   <footer class="site-footer" id="contact" aria-labelledby="contact-title">
     <div class="container">
       <div class="footer-top">
-        <h2 class="footer-statement" id="contact-title" data-bind="footerStatement">写信交流、交换友链，或聊聊新想法。</h2>
+        <h2 class="footer-statement" id="contact-title" data-bind="footerStatement">欢迎交流统计、数据工具，或交换友链。</h2>
 
         <ul class="contact-list" id="contact-list">
           <li class="contact-item">
-            <span class="contact-item__label">电子邮箱</span>
+            <span class="contact-item__label">Gmail</span>
             <div class="contact-item__actions">
-              <a class="contact-item__value" href="mailto:3456038583@qq.com" data-bind="emailLink">3456038583@qq.com</a>
-              <button class="copy-btn" type="button" data-copy="3456038583@qq.com">复制邮箱</button>
+              <a class="contact-item__value" href="mailto:feikntn111@gmail.com">feikntn111@gmail.com</a>
+              <button class="copy-btn" type="button" data-copy="feikntn111@gmail.com">复制邮箱</button>
             </div>
           </li>
           <li class="contact-item">
@@ -303,9 +310,21 @@
             </div>
           </li>
           <li class="contact-item">
-            <span class="contact-item__label">社交主页</span>
+            <span class="contact-item__label">X (Twitter)</span>
             <div class="contact-item__actions">
-              <a class="contact-item__value" href="#profile">在配置文件中添加 Bilibili、X 或 Telegram</a>
+              <a class="contact-item__value" href="https://x.com/feikntn111" target="_blank" rel="noopener noreferrer">@feikntn111</a>
+            </div>
+          </li>
+          <li class="contact-item">
+            <span class="contact-item__label">Telegram</span>
+            <div class="contact-item__actions">
+              <a class="contact-item__value" href="https://t.me/feikntn222" target="_blank" rel="noopener noreferrer">@feikntn222</a>
+            </div>
+          </li>
+          <li class="contact-item">
+            <span class="contact-item__label">Instagram</span>
+            <div class="contact-item__actions">
+              <a class="contact-item__value" href="https://www.instagram.com/feikntn111" target="_blank" rel="noopener noreferrer">@feikntn111</a>
             </div>
           </li>
         </ul>
