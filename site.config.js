@@ -28,7 +28,7 @@ export const SITE_CONFIG = {
   heroStats: [
     { value: '2', label: '在线站点' },
     { value: '5', label: '公开项目' },
-    { value: '6', label: '社交入口' },
+    { value: '7', label: '社交入口' },
   ],
 
   // 首屏右侧「MY DIGITAL DESK」3D 悬浮桌面
@@ -296,6 +296,13 @@ export const SITE_CONFIG = {
       label: 'Bilibili',
       text: 'feikntn111',
       href: 'https://space.bilibili.com/3493279823825234',
+      external: true,
+    },
+    {
+      icon: 'youtube',
+      label: 'YouTube',
+      text: '@111feikntn',
+      href: 'https://www.youtube.com/@111feikntn',
       external: true,
     },
   ],
